@@ -1,4 +1,13 @@
+const PI: f32 = 3.14;
+static mut GLOBAL_VARIABLE: u8 = 1;
+
 fn main() {
+    println!("PI = {}", PI);
+
+    unsafe {
+        println!("Global variable = {}", GLOBAL_VARIABLE);
+    }
+
     let variable: i32 = 300;
     println!(
         "Variable = {}, size = {} bytes",
