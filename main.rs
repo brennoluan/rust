@@ -81,6 +81,15 @@ fn conditionals() {
 
     let condition = if isAdult { "Adult" } else { "Minor" };
     println!("Condition: {}", condition);
+
+    let language = "Rust";
+    let proposity = match language {
+        "Rust" => "Safe and fast",
+        "PHP" => "Web development",
+        "Python" => "Easy to learn",
+        _ => "Unknown language",
+    };
+    println!("Proposity of {} is {}", language, proposity);
 }
 
 fn repetitions() {
