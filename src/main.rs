@@ -1,5 +1,5 @@
 const PI: f32 = 3.14;
-static mut GLOBAL_VARIABLE: u8 = 1;
+static GLOBAL_VARIABLE: u8 = 1;
 
 fn sum(a: i32, b: i32) -> i32 {
     println!("{} + {} = {}", a, b, a + b);
@@ -23,9 +23,7 @@ fn shade() {
 fn escope() {
     println!("PI = {}", PI);
 
-    unsafe {
-        println!("Global variable = {}", GLOBAL_VARIABLE);
-    }
+    println!("Global variable = {}", GLOBAL_VARIABLE);
 
     let variable: i32 = 300;
     println!(
@@ -73,9 +71,9 @@ fn main() {
 fn conditionals() {
     let age: u8 = 17;
     let person_in_charge_authorized: bool = true;
-    let isAdult = age >= 18;
+    let is_adult = age >= 18;
 
-    if isAdult {
+    if is_adult {
         println!("Adult");
     } else if age > 16 && person_in_charge_authorized {
         println!("Minor with authorization");
@@ -83,7 +81,7 @@ fn conditionals() {
         println!("Minor");
     }
 
-    let condition = if isAdult { "Adult" } else { "Minor" };
+    let condition = if is_adult { "Adult" } else { "Minor" };
     println!("Condition: {}", condition);
 
     let language = "Rust";
@@ -100,7 +98,7 @@ fn repetitions() {
     let mut counter = 0;
 
     while counter < 5 {
-        if (counter == 3) {
+        if counter == 3 {
             println!("Counter is 3, skipping this iteration");
             counter += 1;
             continue;
