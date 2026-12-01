@@ -1,6 +1,8 @@
 # brenno_rust
 
-Projeto de estudos em Rust criado durante os cursos da Alura.
+Projeto de estudos em Rust criado durante o curso
+[Rust: aprendendo uma linguagem segura e performática](https://cursos.alura.com.br/course/rust-linguagem-programacao-performatica-segura)
+da Alura.
 
 O programa demonstra conceitos fundamentais da linguagem, incluindo:
 
