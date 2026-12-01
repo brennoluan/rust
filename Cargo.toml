@@ -1,0 +1,4 @@
+[package]
+name = "brenno_rust"
+version = "0.0.1"
+authors = ["Brenno Luan <brennoluan8530@gmail.com>"]
