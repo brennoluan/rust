@@ -67,6 +67,7 @@ fn main() {
     ownership();
 
     pattern_matching();
+    errors();
 }
 
 fn conditionals() {
@@ -149,4 +150,17 @@ fn pattern_matching() {
             }
         )
     }
+}
+
+fn errors() {
+    //panic!("This is a panic!");
+    match result() {
+        Ok(s) => println!("Result: {}", s),
+        Err(e) => println!("Error: {}", e),
+    }
+}
+
+fn result() -> Result<String, u8> {
+    //Ok(String::from("All good!"))
+    Err(42)
 }
