@@ -1,6 +1,11 @@
 const PI: f32 = 3.14;
 static mut GLOBAL_VARIABLE: u8 = 1;
 
+fn sum(a: i32, b: i32) -> i32 {
+    println!("{} + {} = {}", a, b, a + b);
+    a + b
+}
+
 fn shade() {
     let a = 123;
 
@@ -11,6 +16,7 @@ fn shade() {
         let a = 777;
         println!("Inner scope: a = {}", a);
     }
+
     println!("Outer scope: a = {}", a);
 }
 
@@ -54,4 +60,6 @@ fn escope() {
 fn main() {
     escope();
     shade();
+
+    println!("Sum = {}", sum(2, 2));
 }
