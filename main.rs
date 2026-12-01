@@ -41,8 +41,7 @@ fn escope() {
         std::mem::size_of_val(&decimal)
     );
 
-    let mut boolean: bool = true;
-    boolean = false;
+    let boolean: bool = true;
     println!(
         "Boolean = {}, size = {} bytes",
         boolean,
@@ -62,4 +61,23 @@ fn main() {
     shade();
 
     println!("Sum = {}", sum(2, 2));
+
+    conditionals();
+}
+
+fn conditionals() {
+    let age: u8 = 17;
+    let person_in_charge_authorized: bool = true;
+    let isAdult = age >= 18;
+
+    if isAdult {
+        println!("Adult");
+    } else if age > 16 && person_in_charge_authorized {
+        println!("Minor with authorization");
+    } else {
+        println!("Minor");
+    }
+
+    let condition = if isAdult { "Adult" } else { "Minor" };
+    println!("Condition: {}", condition);
 }
