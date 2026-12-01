@@ -64,6 +64,9 @@ fn main() {
 
     conditionals();
     repetitions();
+    ownership();
+
+    pattern_matching();
 }
 
 fn conditionals() {
@@ -117,5 +120,33 @@ fn repetitions() {
         }
         println!("Loop: number = {}", number);
         number += 1;
+    }
+}
+
+fn ownership() {
+    let mut one_string = String::from("Hello");
+    theft(&mut one_string);
+
+    println!("{}", one_string);
+}
+
+fn theft(string: &mut String) {
+    string.push_str(", world!");
+    println!("Theft: {}", string);
+}
+
+fn pattern_matching() {
+    for x in 1..=20 {
+        println!(
+            "{}: {}",
+            x,
+            match x {
+                1 => "Little",
+                2 | 3 => "Medium",
+                4..10 => "Big",
+                _ if x % 2 == 0 => "Even",
+                _ => "Very",
+            }
+        )
     }
 }
