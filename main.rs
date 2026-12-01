@@ -63,6 +63,7 @@ fn main() {
     println!("Sum = {}", sum(2, 2));
 
     conditionals();
+    repetitions();
 }
 
 fn conditionals() {
@@ -80,4 +81,32 @@ fn conditionals() {
 
     let condition = if isAdult { "Adult" } else { "Minor" };
     println!("Condition: {}", condition);
+}
+
+fn repetitions() {
+    let mut counter = 0;
+
+    while counter < 5 {
+        if (counter == 3) {
+            println!("Counter is 3, skipping this iteration");
+            counter += 1;
+            continue;
+        }
+
+        println!("Counter = {}", counter);
+        counter += 1;
+    }
+
+    for i in 0..=5 {
+        println!("For loop: i = {}", i);
+    }
+
+    let mut number = 0;
+    loop {
+        if number >= 3 {
+            break;
+        }
+        println!("Loop: number = {}", number);
+        number += 1;
+    }
 }
