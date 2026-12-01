@@ -1,7 +1,20 @@
 const PI: f32 = 3.14;
 static mut GLOBAL_VARIABLE: u8 = 1;
 
-fn main() {
+fn shade() {
+    let a = 123;
+
+    {
+        let b = 456;
+        println!("Inner scope: b = {}", b);
+
+        let a = 777;
+        println!("Inner scope: a = {}", a);
+    }
+    println!("Outer scope: a = {}", a);
+}
+
+fn escope() {
     println!("PI = {}", PI);
 
     unsafe {
@@ -36,4 +49,9 @@ fn main() {
         letter,
         std::mem::size_of_val(&letter)
     );
+}
+
+fn main() {
+    escope();
+    shade();
 }
